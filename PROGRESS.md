@@ -15,7 +15,7 @@
 ## 当前状态
 
 - 仓库：https://github.com/dingyining2007/open-physics
-- 最新 commit：`68fe0537`（P12，strong-cp-status.md **81,321 B**）、`25a6db2f`（P12 自检脚本）。此前 `a7006d83`（P11，strong-cp-status.md **75,343 B**）。P9 commit `c52b00d4`（74,276 B）、P8 `c42b075`（71,509 B）、P7 `34bb6fbd`（67,390 B）。5 个 PDF 仍附（aa710fa3…0c2bc6e4）。
+- 最新 commit：`80af7155`（P13-a，strong-cp-status.md **93,939 B**）、`22d8f592`（P13-a 脚本 12,695 B）、`5432af71`（PROGRESS.md 35,706 B）—— **2026-12-02 API size + git hash-object 双重校验一致 ✅**。此前 `8959d871`（P13，88,681 B）、`68fe0537`（P12，81,321 B）、`25a6db2f`（P12 自检脚本）、`a7006d83`（P11，75,343 B）。P9 commit `c52b00d4`（74,276 B）、P8 `c42b075`（71,509 B）、P7 `34bb6fbd`（67,390 B）。5 个 PDF 仍附（aa710fa3…0c2bc6e4）。P13-a 引用的两篇原文 PDF 本轮未入库（`papers/src/` 未同步，仅本地 /tmp 读过，**入库属可选**）。
 - **2026-11-29 21:00 已推送 main【实测】**（GitHub Contents API PUT 直推）：
   - `a7006d83` papers/strong-cp-status.md（75,343 B）—— API `size=75343`、`sha=a7006d83bacf` = 本地 `git hash-object` **一致 ✅**
   - staging 内部仍**不是 git clone**：后续改动照旧用 Contents API 推，sha 以 API 返回为准，**不得写假 sha**
