@@ -879,6 +879,47 @@ python3 scripts/p12_axiom_calc_table.py
 
 **④ 诚实边界**：① 普查基于 pypdf 文本提取，**公式号/脚注体例以原文为准**；② "库内 9 篇不存在固定 Q 数据"≠"公开文献不存在"；③ 未对 2608.22587 之外的新文做任何评价。
 
+---
+
+##### 6.8 P13-b / P13-e 执行结果（2026-12-04 夜，丁宁批准外部检索）：E 线已被引 9 次（含对立阵营主力）；库外候选数据源全部为方法论文，真实数据线索指向 Pisa 2604.28035【读码 + 外部检索·INSPIRE】
+
+**触发**：丁宁 22:53 批准 P13-b/P13-e（外部检索，INSPIRE/Semantic Scholar + 库外数据源定位）。本段为执行结果，全部经外网实测（`socks5h://127.0.0.1:10808`）。
+
+**① P13-b · E 线（Bhattacharya 2512.10127）的引文网络【INSPIRE 实测】**
+
+- INSPIRE 主源确认 `2512.10127` = **Bhattacharya, Tanmoy**（Los Alamos），标题 **"Comment on the claim of physical irrelevance of the topological term"**，recid `3092086`，字段 **`citation_count = 9`**（被引 9 次）。
+- 其**自身参考文献**含 `2404.16026`（Ai–Garbrecht–Tamit）与 `2601.18248`（Aghaie–Sato v2）→ 确认这篇 "Comment" 是在评论/回应这两方。
+- **被引 9 篇**（`refersto:recid:3092086`，已逐篇核对 reference list 确实含 3092086，方向无误）：
+  | arXiv | 作者（简） | 阵营/性质 |
+  |---|---|---|
+  | 2404.16026 | Ai, Garbrecht, Tamarit | **对立阵营主力**（v2 2026-05-22 补引本篇） |
+  | 2601.18248 | Aghaie, Sato | 对立阵营（转子类比） |
+  | 2607.10606 | Blum, He, Izubuchi, Jin, Ohki… | nEDM 格点（2608.22587 作者组） |
+  | 2601.07165 | Williams, A.G. | 第三方 |
+  | 2607.10272 | Williams, A.G. | 第三方 |
+  | 2605.06787 | Fernández Navarro, Zamoro, Pesut, Ponce… | 第三方 |
+  | 2601.19735 | Sannino, F. | 第三方（强耦合） |
+  | 2604.28035 | Bonanno, Bonati, D'Elia | **Pisa 固定拓扑 QCD**（疑似真实数据来源，见②） |
+  | 2609.00620 | Ai, W.-Y. | "Status of the strong CP problem"（已入 §参考） |
+- **关键修正**：§6.5.2 / P13 曾写「E 线（Bhattacharya Q²/V + Q(V)=⟨Q⟩_θ）**两条至今未见正面回应**」。**此判定需收窄**——本篇 2512.10127 已被引 9 次，且对立阵营主力 2404.16026 **v2 自身就引用了它**（时间悖论的解释：v2 晚于 2512.10127，v1 不引）。即 E 线已**进入对立阵营的回应链路**，不再是"无人接手"。但需注意：被引 ≠ 被**认可**；2404.16026 v2 引它是为了反驳/评论，故"方案已被执行出数"仍**不成立**（与 6.7 结论一致）。
+- 时间悖论澄清：2404.16026 编号显示 2024-04 却"引用"2025-12 的 2512.10127，实为 **v2（2026-05-22 大改）补入**该引用；INSPIRE 记录的是 v2 的 reference list。已逐篇核验 2604.28035 / 2609.00620 / 2601.18248 的 reference 确含 3092086，cited-by 方向无误。
+
+**② P13-e · 库外候选数据源定位【外部检索 + PDF 读码】**
+
+下载并读码三篇候选（arXiv PDF + pdftotext）：
+
+| arXiv | 标题 | 性质判定 |
+|---|---|---|
+| 1105.4749 | Lüscher–Schaefer, "Lattice QCD without topology barriers" (2011) | **方法论论文**（open/Neumann 边界条件突破拓扑壁垒）；含 16 处 "Table" 但为壁垒/自相关时间数据，**非固定 Q 观测量表** |
+| 0707.0396 | Aoki–Fukaya–Hashimoto–Onogi, "Finite volume QCD at fixed topological charge" (2007) | **理论框架论文**（即 P13-a 所读 1/V、Q²/V 闭式来源 eq.(8)(16)(28)(29)）；"fixed topol" 命中 28 次、仅 1 处 "Table"，**是公式推导非数值表** |
+| 2111.09535 | Gattringer–Orasch, "Density of states approach for lattice field theory with topological terms" (2021) | **方法论论文**（密度态方法处理拓扑项）；arXiv 标题确认，PDF 文本抽取为空（疑似图像型/字体嵌入），**非数据表** |
+
+- **结论**：原 P13-e 列的三篇候选**全部为方法/理论论文，均不含"固定 Q 扇区观测量"的公开数值表**。即"用现有公开固定 Q 组态反解 χ_θ"的**现成数值不存在于这三篇**。
+- **真实数据线索**：被引 9 篇中的 **2604.28035（Bonanno–Bonati–D'Elia, Pisa「Fixed-topology QCD」）** 才是最可能的**真实固定拓扑格点数据**来源（Pisa 组长期从事固定拓扑 QCD 模拟并发布 (V, Q) 扇区可观测量）。**本篇本轮未下载读码**，列为 P13-d 的首选数据源，待下一步取文核查是否满足 §6.6.5 三条判据。
+
+**③ 对 P13-d 前置的影响**：P13-d（数值反解 χ_θ）的**数据源**从"三篇候选"收窄为"2604.28035（Pisa）为主，必要时回查 0707.0396 框架 + Lüscher–Schaefer 壁垒法是否附带固定 Q 数据"。P13-d 仍**未执行**（需先取 2604.28035 原文读码 + 按 §6.6.5 判据核验）。
+
+**④ 诚实边界**：① Semantic Scholar 本轮 429 限流、OpenAlex cited-by 端点返回空，**未作为判定依据**，仅以 INSPIRE 双字段（`citation_count` + 逐篇 reference 核验）为准；② arXiv export API 在代理下返回 0 字节（Varnish 302 怪象），已绕开改用 INSPIRE 主源，未用 arXiv API 结论；③ 2604.28035 仅由被引关系与组名推断为"疑似数据源"，**未读码、未确认含固定 Q 数值表**，不得提前判"数据可得"。
 
 ---
 
