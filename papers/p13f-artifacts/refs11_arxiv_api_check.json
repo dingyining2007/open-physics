@@ -1,0 +1,192 @@
+{
+  "source": "/root/.openclaw/workspace/research/open_physics_q15/staging/p13f_refs_11.json",
+  "checked_at": "2026-12-07 14:53 GMT",
+  "ok": true,
+  "total": 11,
+  "entries": [
+    {
+      "ref_id": 146,
+      "ref_raw": "[146] C. Bonati, M. D Elia, A. Scapellato, dependence in SU(3) Y ang-Mills theory from analytic continuation, Phys. Rev. D 93 (2) (2016) 025028.arXiv:1512.01544,doi:10.1103/PhysRevD.93.025028.",
+      "arxiv": "1512.01544",
+      "doi": "10.1103/PhysRevD.93.025028",
+      "api_title": "$θ$ dependence in $SU(3)$ Yang-Mills theory from analytic continuation",
+      "latest_version": "1512.01544v2",
+      "title_hit_words": [
+        "dependence",
+        "su(3)",
+        "theory",
+        "analytic",
+        "continuation"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 147,
+      "ref_raw": "[147] C. Bonanno, C. Bonati, M. D Elia, Large-N S U(N)Y ang-Mills theories with milder topological freezing, JHEP 03 (2021) 111.arXiv: 2012.14000,doi:10.1007/JHEP03(2021)111.",
+      "arxiv": "2012.14000",
+      "doi": "10.1007/JHEP03(2021)111",
+      "api_title": "Large-$N$ $SU(N)$ Yang-Mills theories with milder topological freezing",
+      "latest_version": "2012.14000v2",
+      "title_hit_words": [
+        "large-n",
+        "theories",
+        "milder",
+        "topological",
+        "freezing"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 152,
+      "ref_raw": "[152] C. Bonanno, The large-Nlimit of the topological susceptibility of SU(N)Y ang-Mills theories via Parallel Tempering on Boundary Conditions, JHEP 01 (2026) 039.arXiv:2510.08006,doi:10.1007/JHEP01(2026)039.",
+      "arxiv": "2510.08006",
+      "doi": "10.1007/JHEP01(2026)039",
+      "api_title": "The large-$N$ limit of the topological susceptibility of $\\mathrm{SU}(N)$ Yang-Mills theories via Parallel Tempering on Boundary Conditions",
+      "latest_version": "2510.08006v2",
+      "title_hit_words": [
+        "large-n",
+        "limit",
+        "topological",
+        "susceptibility",
+        "theories",
+        "parallel",
+        "tempering",
+        "boundary",
+        "conditions"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 159,
+      "ref_raw": "[159] C. Bonanno, C. Bonati, M. D Elia, Topological properties ofCP N 1 models in the large-Nlimit, JHEP 01 (2019) 003.arXiv:1807.11357, doi:10.1007/JHEP01(2019)003.",
+      "arxiv": "1807.11357",
+      "doi": "10.1007/JHEP01(2019)003",
+      "api_title": "Topological properties of $CP^{N-1}$ models in the large-$N$ limit",
+      "latest_version": "1807.11357v1",
+      "title_hit_words": [
+        "topological",
+        "properties",
+        "models",
+        "large-n",
+        "limit"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 160,
+      "ref_raw": "[160] S. Borsanyi, et al., Calculation of the axion mass based on high-temperature lattice quantum chromodynamics, Nature 539 (7627) (2016) 69 71.arXiv:1606.07494,doi:10.1038/nature20115.",
+      "arxiv": "1606.07494",
+      "doi": "10.1038/nature20115",
+      "api_title": "Lattice QCD for Cosmology",
+      "latest_version": "1606.07494v2",
+      "title_hit_words": [
+        "lattice"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 167,
+      "ref_raw": "[167] C. Bonanno, M. D Elia, L. Verzichelli, The -dependence of the SU(N) critical temperature at largeN, JHEP 02 (2024) 156.arXiv: 2312.12202,doi:10.1007/JHEP02(2024)156.",
+      "arxiv": "2312.12202",
+      "doi": "10.1007/JHEP02(2024)156",
+      "api_title": "The $θ$-dependence of the $\\mathrm{SU}(N)$ critical temperature at large $N$",
+      "latest_version": "2312.12202v2",
+      "title_hit_words": [
+        "critical",
+        "temperature",
+        "large"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 209,
+      "ref_raw": "[209] C. Bonanno, G. Clemente, M. D Elia, L. Maio, L. Parente, Full QCD with milder topological freezing, JHEP 08 (2024) 236.arXiv: 2404.14151,doi:10.1007/JHEP08(2024)236.",
+      "arxiv": "2404.14151",
+      "doi": "10.1007/JHEP08(2024)236",
+      "api_title": "Full QCD with milder topological freezing",
+      "latest_version": "2404.14151v2",
+      "title_hit_words": [
+        "milder",
+        "topological",
+        "freezing"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 215,
+      "ref_raw": "[215] J. Liang, A. Alexandru, T. Draper, K.-F . Liu, B. Wang, G. Wang, Y .-B. Y ang, Nucleon electric dipole moment from the term with lattice chiral fermions, Phys. Rev. D 108 (9) (2023) 094512.arXiv:2301.04331,doi:10.1103/PhysRevD.108.094512.",
+      "arxiv": "2301.04331",
+      "doi": "10.1103/PhysRevD.108.094512",
+      "api_title": "Nucleon Electric Dipole Moment from the $θ$ Term with Lattice Chiral Fermions",
+      "latest_version": "2301.04331v1",
+      "title_hit_words": [
+        "nucleon",
+        "electric",
+        "dipole",
+        "moment",
+        "lattice",
+        "chiral",
+        "fermions"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 262,
+      "ref_raw": "[262] M. D Elia, F . Negro, dependence of the deconfinement temperature in Y ang-Mills theories, Phys. Rev. Lett. 109 (2012) 072001.arXiv: 1205.0538,doi:10.1103/PhysRevLett.109.072001.",
+      "arxiv": "1205.0538",
+      "doi": "10.1103/PhysRevLett.109.072001",
+      "api_title": "Theta dependence of the deconfinement temperature in Yang-Mills theories",
+      "latest_version": "1205.0538v2",
+      "title_hit_words": [
+        "dependence",
+        "deconfinement",
+        "temperature",
+        "theories"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 268,
+      "ref_raw": "[268] C. Bonanno, C. Bonati, M. Papace, D. Vadacchino, The -dependence of the Y ang-Mills spectrum from analytic continuation, JHEP 05 (2024) 163.arXiv:2402.03096,doi:10.1007/JHEP05(2024)163.",
+      "arxiv": "2402.03096",
+      "doi": "10.1007/JHEP05(2024)163",
+      "api_title": "The $θ$-dependence of the Yang-Mills spectrum from analytic continuation",
+      "latest_version": "2402.03096v2",
+      "title_hit_words": [
+        "spectrum",
+        "analytic",
+        "continuation"
+      ],
+      "title_hit": true,
+      "checked": true
+    },
+    {
+      "ref_id": 290,
+      "ref_raw": "[290] M. Bruno, S. Schaefer, R. Sommer, Topological susceptibility and the sampling of field space inN f = 2 lattice QCD simulations, JHEP 08 (2014) 150.arXiv:1406.5363,doi:10.1007/JHEP08(2014)150.",
+      "arxiv": "1406.5363",
+      "doi": "10.1007/JHEP08(2014)150",
+      "api_title": "Topological susceptibility and the sampling of field space in $N_f=2$ lattice QCD simulations",
+      "latest_version": "1406.5363v2",
+      "title_hit_words": [
+        "topological",
+        "susceptibility",
+        "sampling",
+        "field",
+        "space",
+        "lattice",
+        "simulations"
+      ],
+      "title_hit": true,
+      "checked": true
+    }
+  ]
+}
