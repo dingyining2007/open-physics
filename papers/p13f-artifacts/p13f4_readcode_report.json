@@ -1,0 +1,163 @@
+{
+  "papers": 11,
+  "total": 11,
+  "rows": [
+    {
+      "ref": 146,
+      "arxiv": "1512.01544",
+      "ver": "1512.01544v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 0,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 5,
+      "cp_odd_edm": 0,
+      "q0_lang": 0,
+      "grid_like_tokens": 0,
+      "evidence": []
+    },
+    {
+      "ref": 147,
+      "arxiv": "2012.14000",
+      "ver": "2012.14000v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 0,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 4,
+      "cp_odd_edm": 0,
+      "q0_lang": 0,
+      "grid_like_tokens": 0,
+      "evidence": []
+    },
+    {
+      "ref": 152,
+      "arxiv": "2510.08006",
+      "ver": "2510.08006v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 1,
+      "fixed_topology_refs_only": 2,
+      "imaginary_theta": 0,
+      "cp_odd_edm": 0,
+      "q0_lang": 0,
+      "grid_like_tokens": 0,
+      "evidence": [
+        "The rapid growth of the autocorrelation time of the topological charge thus induces a severe loss of ergodicity of the Monte Carlo Markov chain, which tends to remain frozen in a fixed topological sector for a very long time, preventing a correct sampling of the topological charge distribution. Moreover, increasing the rank of the gauge group N at fixed lattice spacing furt"
+      ]
+    },
+    {
+      "ref": 159,
+      "arxiv": "1807.11357",
+      "ver": "1807.11357v1",
+      "state": "ok",
+      "fixed_topology_hits_body": 0,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 3,
+      "cp_odd_edm": 0,
+      "q0_lang": 0,
+      "grid_like_tokens": 0,
+      "evidence": []
+    },
+    {
+      "ref": 160,
+      "arxiv": "1606.07494",
+      "ver": "1606.07494v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 5,
+      "fixed_topology_refs_only": 1,
+      "imaginary_theta": 0,
+      "cp_odd_edm": 0,
+      "q0_lang": 8,
+      "grid_like_tokens": 0,
+      "evidence": [
+        "ration in case of topology change. The typical acceptance rates were 40% on the coarsest lattices and higher on the finer ones. The finite temperature ensembles, unconstrained and fixed topology, are listed in the analysis section, Section S10. 4 S2 Lattice methods for the equation of state For 2+1 dynamical fl",
+        "ain the topology but suppresses the probability of the low lying modes of DW . In a continuous update algorithm, no eigenmode of DW can cross zero, which is equivalent to having a fixed topology. The role of the boson fields is to cancel the ultraviolet modes of the extra Wilson fermions. These boson fields are also irrelevant in the continuum limit. S5.1 Odd flavor",
+        "show that the determinant of the one flavor Dirac operator is det Dov ∼ det H±2 where the proportionality constants depend only on the topological charge. Since we do our runs at fixed topology, these constants can be factored out from the partition function and become irrelevant. Therefore a straightforward HMC with either of the H±2 operators corresponds to simulating",
+        "an be factored out from the partition function and become irrelevant. Therefore a straightforward HMC with either of the H±2 operators corresponds to simulating a single flavor at fixed topology. The actual implementation is very simple: the pseudo-fermion generated at the beginning of each trajectory of the HMC has to be projected to one of the chirality sectors. We"
+      ]
+    },
+    {
+      "ref": 167,
+      "arxiv": "2312.12202",
+      "ver": "2312.12202v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 0,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 5,
+      "cp_odd_edm": 0,
+      "q0_lang": 0,
+      "grid_like_tokens": 0,
+      "evidence": []
+    },
+    {
+      "ref": 209,
+      "arxiv": "2404.14151",
+      "ver": "2404.14151v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 1,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 0,
+      "cp_odd_edm": 0,
+      "q0_lang": 1,
+      "grid_like_tokens": 1,
+      "evidence": [
+        "ior in the inverse lattice spacing [24–26]. In practice, this means that, if the lattice spacing is taken to be too fine, the Monte Carlo Markov chain tends to remain trapped in a fixed topological sector, and very few to no fluctuations of Q are observed during an affordable simulation, hence the name “topological freezing”. This loss of ergodicity ultimately prevents from"
+      ]
+    },
+    {
+      "ref": 215,
+      "arxiv": "2301.04331",
+      "ver": "2301.04331v1",
+      "state": "ok",
+      "fixed_topology_hits_body": 0,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 0,
+      "cp_odd_edm": 34,
+      "q0_lang": 0,
+      "grid_like_tokens": 1,
+      "evidence": []
+    },
+    {
+      "ref": 262,
+      "arxiv": "1205.0538",
+      "ver": "1205.0538v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 0,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 3,
+      "cp_odd_edm": 0,
+      "q0_lang": 0,
+      "grid_like_tokens": 0,
+      "evidence": []
+    },
+    {
+      "ref": 268,
+      "arxiv": "2402.03096",
+      "ver": "2402.03096v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 6,
+      "fixed_topology_refs_only": 2,
+      "imaginary_theta": 3,
+      "cp_odd_edm": 0,
+      "q0_lang": 1,
+      "grid_like_tokens": 0,
+      "evidence": [
+        "y useful in numerical simulations. As shown in [60, 61], these coefficients describe the systematical error that would be introduced by estimating the spectrum from simulations at fixed topological charge Q. If M is the mass of a state and M (Q) is its estimate at fixed topological charge Q, then M (Q) − M M2",
+        "the systematical error that would be introduced by estimating the spectrum from simulations at fixed topological charge Q. If M is the mass of a state and M (Q) is its estimate at fixed topological charge Q, then M (Q) − M M2 ≈ , (1.5)",
+        "+ · · · ), χ is the topological susceptibility and V the space-time volume. The coefficient m2 can thus be used to impose an upper bound on the finite size effects introduced by a fixed topological background in the computation of the m0++ glueball mass. This paper is organized as follows: in Sec. 2 we present our numerical setup, discussing the discretization adopted, t",
+        "ueball mass and the string tension are affected by the topological freezing, i.e., the sys- tematics induced by using for their estimation an ensemble of gauge configurations with fixed topological charge. Such a quantitative information is very useful. Indeed, given the – 13 – very fast growth of the integrat"
+      ]
+    },
+    {
+      "ref": 290,
+      "arxiv": "1406.5363",
+      "ver": "1406.5363v2",
+      "state": "ok",
+      "fixed_topology_hits_body": 0,
+      "fixed_topology_refs_only": 0,
+      "imaginary_theta": 0,
+      "cp_odd_edm": 0,
+      "q0_lang": 0,
+      "grid_like_tokens": 0,
+      "evidence": []
+    }
+  ]
+}
