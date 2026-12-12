@@ -24,6 +24,11 @@
 - **新队列 A1/A2/A3 已全部完成**（见「下一步队列」节）；剩余 B1（2026-12 后新文检索）**需丁宁批准**。
 - staging 内部仍**不是 git clone**：改动一律用 Contents API 推，sha 以 API 返回为准，**不得写假 sha**。
 - ⚠️ **踩坑（2026-12-13）**：`push_contents.py` 给 PUT 传 12 位短 sha ⇒ **HTTP 409 Conflict**；PUT 必须用完整 40 位 sha。
+- **2026-12-13 推送校验全通过**（repo `dingyining2007/open-physics`，8 文件，remote sha == 本地 `git hash-object` 且 size 一致）：
+  `strong-cp-status.md` `91bcb6b52f`(149,325) / `PROGRESS.md` `485b04fc83`(73,424) /
+  `p13h_precision_requirement.py` `c7bac908b6`(6,040) / `p13h2_..._corrected.py` `77ed536be3`(5,101) /
+  `p13i_m2_algebra_check.py` `0cbe091fcc`(5,398) / `a1_large_N_scaling.py` `675b71d4c0`(7,224) /
+  `a2_theta_bar_budget.py` `5a026ee7f3`(7,011) / `a3_six_schemes_table.py` `9f76fd64cd`(7,277)
 - Issue：7 个，5 结 2 开（#4 判据+方案表、#7 θ 与 θ̄ 归因）
 - 本地工作目录：`/root/.openclaw/workspace/research/open_physics_q15/staging`（纯 staging，非 git clone）
 
